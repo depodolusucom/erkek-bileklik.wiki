@@ -1,0 +1,1 @@
+erkek aksesuarlar olarak en kullanışlı olanı [erkek bileklik](https://www.depodolusu.com/)tir. [erkek bileklik](https://www.depodolusu.com/) takan kişi havalı ve yakışıklı olur. Depodolusu [erkek bileklik](https://www.depodolusu.com/)lerdeki çeşitleriyle size tarz olmayı sunuyor.
